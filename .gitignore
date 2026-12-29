@@ -1,0 +1,3 @@
+projeto/dados-brutos/*
+!projeto/dados-brutos/.gitkeep
+.DS_Store
